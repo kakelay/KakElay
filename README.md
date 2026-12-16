@@ -1,7 +1,5 @@
 # IF YOU CAN WRITE DOWN THE PROBLEM, HALF OF IT IS ALREADY SOLVED.
 
-#menu
-
 <table width="700px">
   <tbody>
     <tr valign="top">
@@ -89,18 +87,6 @@
 
 > [!NOTE]
 > If you are not strong enough, people will not notice you. Keep learning and keep building.
-
-> [!TIP]
-> Focus on one thing, master it, then move on to the next level.
-
-> [!IMPORTANT]
-> My goal is to build products used nationwide and eventually establish my own software company.
-
-> [!WARNING]
-> Be aware of project scope creep, technical debt, and inadequate testing. These issues can delay delivery and reduce product quality.
-
-> [!CAUTION]
-> Don't spend too much time comparing yourself to others. Invest that time in improving your skills and building real projects.
 
  
 ### Quote
