@@ -88,9 +88,6 @@
 > [!NOTE]
 > If you are not strong enough, people will not notice you. Keep learning and keep building.
 
- 
-### Quote
-
 ### Quotes
 
 > "Success comes from solving real problems, not from writing more code."
